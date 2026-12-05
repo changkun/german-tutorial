@@ -200,11 +200,9 @@ svg { overflow: visible; }
 .main { padding: 22px 32px 48px; }
 @media (max-width: 960px) { .main { padding: 22px 16px 48px; } }
 .doc { max-width: var(--col); margin: 0 auto; }
+/* The start page and the list pages are 60rem wide, and their text runs that width like
+   the title block and the tables: a paragraph kept narrower leaves a hole beside it. */
 .k-list .doc, .k-home .doc { max-width: 60rem; }
-.k-list .prose > :is(p, ul, ol, blockquote),
-.k-list .sec > :is(p, ul, ol, blockquote),
-.k-home .prose > :is(p, ul, ol, blockquote),
-.k-home .sec > :is(p, ul, ol, blockquote, details) { max-width: var(--col); }
 .doc-head { margin: 6px 0 16px; }
 .kicker { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 6px; font-size: 14px; color: var(--ink-3); }
 .kicker a { color: inherit; }
